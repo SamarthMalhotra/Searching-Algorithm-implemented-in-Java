@@ -1,5 +1,5 @@
 import java.util.*;
-// Time Complexity of Binary is Logarithmic.
+// Time Complexity of Binary Search is Logarithmic.
 public class BinarySearch{
     public static int binarySearch(int arr[],int key)
     {  int start=0;
